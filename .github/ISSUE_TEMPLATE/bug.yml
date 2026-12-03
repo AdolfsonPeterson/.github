@@ -1,0 +1,56 @@
+name: Bug report
+description: Something is broken or behaving incorrectly
+labels: ["bug", "needs-triage"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What's wrong?
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ...\n2. ...\n3. ..."
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Impact
+      options:
+        - Blocking - users can't work
+        - High - major feature broken
+        - Medium - workaround exists
+        - Low - cosmetic
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment / app version / tenant
+  - type: dropdown
+    id: source
+    attributes:
+      label: Reported via
+      options:
+        - Teams
+        - Email
+        - Phone/Meeting
+        - Other
+  - type: textarea
+    id: context
+    attributes:
+      label: Original conversation
+      description: Paste the Teams/email text or a link. Screenshots welcome.
+  - type: input
+    id: ado
+    attributes:
+      label: ADO work item / branch (if any)
+      placeholder: "AB#1234"
