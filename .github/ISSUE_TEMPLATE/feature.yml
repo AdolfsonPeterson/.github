@@ -1,0 +1,38 @@
+name: Feature request
+description: A new capability or improvement
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / user need
+      description: Who needs this and why?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      placeholder: "- [ ] ..."
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Now
+        - Next
+        - Later
+        - Nice to have
+  - type: textarea
+    id: context
+    attributes:
+      label: Original conversation / requester
+  - type: input
+    id: ado
+    attributes:
+      label: ADO work item (if any)
+      placeholder: "AB#1234"
